@@ -1,35 +1,22 @@
-# CIBIL Predictor
+# Credit Score & Loan Approval Dashboard
 
-A simple machine learning project to predict a user's CIBIL score category based on financial details.
+A full-stack project that brings credit history, monthly loan payments and loan approval predictions into one dashboard. The predictions are educational estimates, not official credit scores or lending decisions.
 
-## 🔍 Features
+## Explore the application
 
-- Predicts CIBIL score category: **Good**, **Average**, or **Poor**
-- Takes inputs like:
-  - Income
-  - Age
-  - Credit history
-  - Number of loans
-  - Employment type
-- User-friendly interface
+| Component | Responsibility | Technologies |
+| --- | --- | --- |
+| [Dashboard](Cibil_Predictor/Frontend/) | Visualizes credit scores, loan types and monthly payments. Supports printable reports. | React, Vite, Tailwind CSS, Recharts |
+| [Application API](Cibil_Predictor/Backend/) | Handles authentication, account data and payment reminders. | Node.js, Express, MongoDB, JWT, Nodemailer |
+| [Prediction service](Cibil_Predictor/AIBackend/) | Runs predictions separately from the application API. | Python, Flask, scikit-learn |
 
-## 🛠️ Tech Stack
+## Review the code
 
-- Python
-- scikit-learn
-- Pandas, NumPy
-- HTML, CSS, JavaScript
-- Flask or Streamlit
+```bash
+git clone https://github.com/varun615242/Cibil-Predictor.git
+cd Cibil-Predictor/Cibil_Predictor
+```
 
-## ▶️ How to Run
+See the [project documentation](Cibil_Predictor/README.md) for model details, feature descriptions and development notes. Use synthetic financial data for demonstrations.
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/Cibil-Predictor.git
-   cd Cibil-Predictor
-
-
-
-Varun Pothurajula
-Email: varun.pothurajuladi@example.com
-GitHub: varun615242
+[Varun Pothurajula](https://github.com/varun615242) · [Portfolio](https://varun615242.github.io/portfolio/)
